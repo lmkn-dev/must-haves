@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inspiration"
+  short_description: "Research and synthesize original web design references"
+  default_prompt: "Use $inspiration to research relevant design references and create an original direction for my website or app."

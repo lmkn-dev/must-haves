@@ -1,0 +1,14 @@
+interface:
+  display_name: Critical Evaluation SaaS
+  short_description: Stress-test SaaS value, defensibility and viability
+  default_prompt: Use $critical-evaluation-saas to evaluate my SaaS idea and identify
+    whether I should build, validate, pivot, or kill it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
